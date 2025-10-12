@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>AutoSparesHub Catalog</title>
+    <title>AutoSparesHub</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     {{-- Bootstrap CDN --}}
@@ -213,7 +213,7 @@
     </div>
 
     <div class="container">
-        <!-- Simple Search Bar -->
+        <!-- Search Bar -->
         <div class="row mb-4">
             <div class="col-md-6 mx-auto">
                 <form action="{{ route('store') }}" method="GET" class="d-flex">
